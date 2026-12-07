@@ -1,0 +1,5 @@
+# Secrets et réglages locaux : ne jamais pousser
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
